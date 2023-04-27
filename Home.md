@@ -30,7 +30,7 @@ When a cycle is running, the selection cursor will be locked to the active icon 
 
 Navigation through the settings menu is done via the encoder knob and button.   To navigate "up" a menu (or back to home) you will rotate the knob such that the topmost item is selected, and displays `[...]`  Some options are toggled just by pressing the button, others will allow you to turn the knob to change values, and press again to confirm. 
 
-**Do not spin the knob quickly to change values, this can cause the value to change erratically, this warning will be removed when the bug is fixed **
+** Do not spin the knob quickly to change values, this can cause the value to change erratically, this warning will be removed when the bug is fixed **
 
 - Settings take effect immediately without restart with the exception of Encoder Inversion.   
 - Settings are saved to EEPROM once per minute if there are changes that need to be saved.  
